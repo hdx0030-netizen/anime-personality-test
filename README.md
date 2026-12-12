@@ -8,7 +8,7 @@
 
 ## 运行画面
 
-以下截图来自 V2.0.0 在同一子路径下的本地生产构建。
+下图来自 2026-12-12 正式站点的 Chromium 实测。查看[生产环境验收记录](DEPLOYMENT.md#公网验收记录)和[首次部署](https://github.com/hdx0030-netizen/anime-personality-test/actions/runs/48985961100)。
 
 ![首页](docs/release/01-home.png)
 

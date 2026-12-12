@@ -9,14 +9,33 @@
 | 分支、标签 | main · v2.0.0 |
 | Pages 来源 | 已在 GitHub 保存为 GitHub Actions，强制 HTTPS。工作流见 [deploy.yml](.github/workflows/deploy.yml) |
 | 本地正式构建 | 2026-12-12 通过。使用目标网址与子路径，生成静态目录索引 |
-| GitHub 托管运行 | 每次推送以 [Actions 运行记录](https://github.com/hdx0030-netizen/anime-personality-test/actions/workflows/deploy.yml) 为准 |
-| 公网验收 | 首轮结果在部署完成后补录。复核方法见下方步骤 5 |
+| GitHub 托管运行 | [首次运行 #1](https://github.com/hdx0030-netizen/anime-personality-test/actions/runs/48985961100) 成功，build 47 秒，deploy 9 秒 |
+| 公网验收 | 2026-12-12 22:33–22:37（北京时间），桌面和移动视口均通过 |
 
 ## 部署前核对
 
 沿用已验收的五章版本。对照验收包，145 个项目文件与归档一致，含题库、计分、角色档案、静态素材、工作流、测试和更新前说明。发布阶段更新 README、本文和配套截图，未更换应用代码、题库、算法、人物或工作流。
 
 本地已执行安装状态检查、TypeScript、ESLint、22 项单元测试、10 项核心用例、10 万组固定种子模拟、素材解码、生产构建和导出校验。Playwright 在桌面、手机和平板视口通过 36 个用例。另在两种视口复核完整答题、重载恢复、32 个角色资源和下载海报，解码的二维码符合目标首页。以上为本地结果，线上验收单独记录。
+
+## 公网验收记录
+
+2026-12-12 22:32（北京时间）GitHub Actions 为 [af0affb](https://github.com/hdx0030-netizen/anime-personality-test/commit/af0affb96a9b330ae899d73e17da24477e1d44d4) 发布了首次静态站点。远端 [v2.0.0](https://github.com/hdx0030-netizen/anime-personality-test/tree/v2.0.0) 指向相同提交。构建日志确认 22 项单元、10 项核心测试、角色模拟、立绘检查与静态导出通过。首次部署后只更新验收记录与运行截图。
+
+使用 Chromium 159.0.8154.6，分别以 1366 × 940 桌面和 390 × 844 触控视口直接访问公开 HTTPS 地址。两次使用独立浏览器上下文，从首页开始，对照题库逐题选择。无请求替换或预设结果。下载图片由本地解码器检查。
+
+| 检查 | 两种视口的结果 |
+| --- | --- |
+| 首页、五章与进度 | 首页 HTTP 200，核对 32 个题干和 128 个选项。刷新后恢复并回看修改。未发现横向溢出 |
+| 人格结果 | 一条乐 75.5%，菲伦 74.6%，四宫辉夜 73.9%。主匹配、两名跨番角色、六维雷达和结果重载通过 |
+| 图鉴 | 8 部作品。逐张解码 32 张 280 × 420 缩略图、32 张 768 × 1152 立绘，核对姓名、作品和路径，档案刷新通过 |
+| 下载与分享 | 两份 1080 × 1920 PNG 均下载成功。抽取人物区域，与一条乐源图不透明像素比对，95.72% 在预设容差内。两份二维码均解码为 https://hdx0030-netizen.github.io/anime-personality-test/ |
+| 资源和网络 | 桌面和移动各观察到 225、228 个响应，无 404、页面异常或控制台错误。刷新与跳转时 5 次请求被取消，涉及的 4 个不同 URL 单独复查均为 HTTP 200。只观察到同站点的资源读取 |
+| 实测范围 | 移动视口为 Chromium 模拟。iOS Safari、安卓真机及微信、QQ 内置浏览器未实测 |
+
+[查看首页](docs/release/01-home.png) · [查看题目](docs/release/02-01.png) · [查看结果](docs/release/03-result.png) · [查看图鉴](docs/release/06-gallery.png)
+
+**依赖维护提醒**　构建日志和本地 npm audit 提示 4 项依赖告警，涉及 Vitest、@vitest/mocker、Tinypool、Sharp，合计 2 严重、1 高、1 中。npm audit --omit=dev 在此次锁文件上返回 0 项。ESLint 9 另有维护期提示。发布产物仅为静态目录。本次保留验收版本的依赖锁定，建议单独评估工具链升级并回归测试，再处理外部提交或不受信任的图像。
 
 ## 流程与路径
 
