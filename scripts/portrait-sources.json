@@ -1,0 +1,1062 @@
+[
+  {
+    "id": "yanami",
+    "name": "八奈见杏菜",
+    "work": "败犬女主太多了！",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://makeine-anime.com/character/",
+    "imageUrl": "https://makeine-anime.com/assets/img/character/img_main02.png",
+    "original": {
+      "path": "review/originals/yanami.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1849970,
+      "sha256": "42ad1805ce7f5e2bca3a087586f324dbb2d136e1bf1cba3452232a9c051fdb3d"
+    },
+    "web": {
+      "path": "public/characters/main/yanami.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 180668,
+      "sha256": "f8bf97fb5b2802e3a0f3ba260a699a02319d1f704f4780b8994f1ea3b2758df4"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/yanami.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 33016,
+      "sha256": "02fec95c0440ba1237c07fea09a0051fbd47a5a3a75a55b37d41007486c19b25"
+    },
+    "promptSha256": "4f7d46b2fa2d6730857de6d5fbb3d2f9125d501838563a7f74efccd62ec187cd",
+    "notes": "蓝色中长发、蝴蝶结与伸手微笑，头顶发束完整。",
+    "approval": "pending"
+  },
+  {
+    "id": "lemon",
+    "name": "烧盐柠檬",
+    "work": "败犬女主太多了！",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://makeine-anime.com/character/",
+    "imageUrl": "https://makeine-anime.com/assets/img/character/img_main03.png",
+    "original": {
+      "path": "review/originals/lemon.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1689703,
+      "sha256": "83a492d2b5ce34626bda6fb804f87de25eb8dcf1a94ddfbfc99bf0fa3e0c4035"
+    },
+    "web": {
+      "path": "public/characters/main/lemon.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 144940,
+      "sha256": "a2f1a72f2d93e039761b6d03c0b04ab67451fdacd7904e50b29d6ae07c9720b8"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/lemon.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 28418,
+      "sha256": "edf52b46e5811e2bc32cbfacd69a82a3c698bcd55f80c6f892052ffd63e25351"
+    },
+    "promptSha256": "aa3b5f0531f9039d35e214a8f9920996f80324ab64570ed4f659cdc71cfb04ed",
+    "notes": "小麦肤色、棕色短发、黄色发夹，正面挥手。",
+    "approval": "pending"
+  },
+  {
+    "id": "komari",
+    "name": "小鞠知花",
+    "work": "败犬女主太多了！",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://makeine-anime.com/character/",
+    "imageUrl": "https://makeine-anime.com/assets/img/character/img_main04.png",
+    "original": {
+      "path": "review/originals/komari.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1656893,
+      "sha256": "4770815c52f6ca98811115258e80e519242ed161cd3742b96749114850d7e809"
+    },
+    "web": {
+      "path": "public/characters/main/komari.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 121634,
+      "sha256": "5d4e3d53a0f5c024f2daa750148f850e34693501368172b3056c2b02517206c2"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/komari.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 23640,
+      "sha256": "81ec4b8fae54319cf2a904c798deb28bc9662e2ad1f11a0efe9e5fe4022af74f"
+    },
+    "promptSha256": "3b954c2428483add85c924a75ca4e10901a83a5730c17b274136ebe308820332",
+    "notes": "酒红偏马尾、青绿色手机，低头攥住手机的神态可辨。",
+    "approval": "pending"
+  },
+  {
+    "id": "nukumizu",
+    "name": "温水和彦",
+    "work": "败犬女主太多了！",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://makeine-anime.com/character/",
+    "imageUrl": "https://makeine-anime.com/assets/img/character/img_main01.png",
+    "original": {
+      "path": "review/originals/nukumizu.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1540572,
+      "sha256": "5333594ac662587be072bb7f9a297794e034743ca50ff0d6a8a26e4d107379fc"
+    },
+    "web": {
+      "path": "public/characters/main/nukumizu.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 103452,
+      "sha256": "d8ea2453f2524220c5bb192ed6f0db0c845fdadb2c7769ea1bcbbdab78ce2af7"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/nukumizu.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 21948,
+      "sha256": "ff6514047a5aa300db3ad5890c375247c782bd9d2f81b63e6b09c33b7aa2fbee"
+    },
+    "promptSha256": "825ddf10373cea072ce1bf501a893313b2ccdcffa1a4c54babcf3ca4f4377d4d",
+    "notes": "黑色短发、绿领带与短袖白衬衣，单手插袋。",
+    "approval": "pending"
+  },
+  {
+    "id": "emilia",
+    "name": "爱蜜莉雅",
+    "work": "Re：从零开始的异世界生活",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://re-zero-anime.jp/tv/character/",
+    "imageUrl": "https://re-zero-anime.jp/tv/assets/character/c/2.webp",
+    "original": {
+      "path": "review/originals/emilia.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1981736,
+      "sha256": "1b987d532a4a93a5da8e0745c6f91e6a0b752fb90d5e3fba858e502f2583002d"
+    },
+    "web": {
+      "path": "public/characters/main/emilia.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 207538,
+      "sha256": "b111095639d8d66cbed6fe84b8da123fa047790f60dcf76ae6cd4702baccc8a1"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/emilia.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 38384,
+      "sha256": "48d63f5e1002c1f51b45041831b6afabf389488239b228f9c867c0cd69f0adfc"
+    },
+    "promptSha256": "3b8d8e35c076c3219747123fb118d65cbb635c589f53921f315ebc623f698967",
+    "notes": "银发、紫眸、白花发饰和紫白长袖，发梢贴近左缘。",
+    "approval": "pending"
+  },
+  {
+    "id": "rem",
+    "name": "雷姆",
+    "work": "Re：从零开始的异世界生活",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://re-zero-anime.jp/tv/character/",
+    "imageUrl": "https://re-zero-anime.jp/tv/assets/character/c/4.png",
+    "original": {
+      "path": "review/originals/rem.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1763068,
+      "sha256": "ede673a272dfc5a4f93af7e5062cc92eb75701a9269e4736f50b133f143e89a9"
+    },
+    "web": {
+      "path": "public/characters/main/rem.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 140592,
+      "sha256": "d3e34c08fab418edc67f8bbbcafe448c184462638b6af574dbebe8b4e7adc8c9"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/rem.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 29320,
+      "sha256": "2539d30b5f45ebd683cabdb32ac091d0a7cc32b6594165c097696b9ffac4cc24"
+    },
+    "promptSha256": "cbe9042b8d31f521789143c5a484c2b69f4cc4ece9b6c1be51810352e339294b",
+    "notes": "蓝色短发、粉色发夹，单眼与交叠的双手清楚，头饰上方余量小。",
+    "approval": "pending"
+  },
+  {
+    "id": "ram",
+    "name": "拉姆",
+    "work": "Re：从零开始的异世界生活",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://re-zero-anime.jp/tv/character/",
+    "imageUrl": "https://re-zero-anime.jp/tv/assets/character/c/5.webp",
+    "original": {
+      "path": "review/originals/ram.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1838757,
+      "sha256": "ca095d5d18b6f9f89a73ffecd2da263e1f805c1eec770cd207ad6044811fe135"
+    },
+    "web": {
+      "path": "public/characters/main/ram.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 167232,
+      "sha256": "7d95d9a92bd3938c3c8c185cbcb3319f3939772128c928a78951393eee58391b"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/ram.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 33594,
+      "sha256": "b59c84d0deb91c38d363d2bcb8d3ef24edfa5a3a899369532fddf2767e712966"
+    },
+    "promptSha256": "0ab9f85bd0c330b41fb69ed0d6d48602022779ee779427f6dd328b49a90022d1",
+    "notes": "粉色短发、蓝色发夹，遮眼方向与雷姆相反，头饰靠近上缘。",
+    "approval": "pending"
+  },
+  {
+    "id": "subaru",
+    "name": "菜月昴",
+    "work": "Re：从零开始的异世界生活",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://re-zero-anime.jp/tv/character/",
+    "imageUrl": "https://re-zero-anime.jp/tv/assets/character/c/1.webp",
+    "original": {
+      "path": "review/originals/subaru.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1624625,
+      "sha256": "4370a84c6ed34f01197f2b9e909745d052d7f4823778b3155ac3c3e67cde8e69"
+    },
+    "web": {
+      "path": "public/characters/main/subaru.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 105132,
+      "sha256": "ecdbe14ce057de080de2abdc763ca4227a4d0d0b4ee4a0008b0615a9fa397a3f"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/subaru.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 23044,
+      "sha256": "35ba7cc7e0facd9ff7fbfe7e9c7a66d2402f729301adf924285b2fc4e7518d6f"
+    },
+    "promptSha256": "d86b30df58b2767062bf69285be696e653f8960ae37751b481a965f8c809bf15",
+    "notes": "黑色短刺发与橙白运动外套，笑容清楚，保留胸前服装徽记。",
+    "approval": "pending"
+  },
+  {
+    "id": "chitoge",
+    "name": "桐崎千棘",
+    "work": "伪恋",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://www.nisekoi.jp/chara/#chitoge",
+    "imageUrl": "https://www.nisekoi.jp/assets/img/chara/02/img_main.png",
+    "original": {
+      "path": "review/originals/chitoge.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2097227,
+      "sha256": "41261873c1fd3cbda22ad65c7711ba07dbd0bfe80fa812ff16e18b017d81c264"
+    },
+    "web": {
+      "path": "public/characters/main/chitoge.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 282910,
+      "sha256": "f7068c34ab131fbd89da204d9780da5281226445c76918adb7010d9164daa201"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/chitoge.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 52276,
+      "sha256": "8ae7c600d1aa7f41722eef23cdb4e549d7cacd57d6c420591904b9982c8a3973"
+    },
+    "promptSha256": "243736f88e94f2db6b7f758fb8458141c540f971dde5d766321c32d5f1a91510",
+    "notes": "金发渐变到粉色，双尖红色发带完整，眨眼比手势。",
+    "approval": "pending"
+  },
+  {
+    "id": "kosaki",
+    "name": "小野寺小咲",
+    "work": "伪恋",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://www.nisekoi.jp/chara/#kosaki",
+    "imageUrl": "https://www.nisekoi.jp/assets/img/chara/03/img_main.png",
+    "original": {
+      "path": "review/originals/kosaki.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1781020,
+      "sha256": "74813f45dda3eea996285c8e6b71d64d2c5580d89764f5110b1800209cc42766"
+    },
+    "web": {
+      "path": "public/characters/main/kosaki.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 174372,
+      "sha256": "6089a791822e6979a9a0d3ea41d4215c9240d9891d542494f9b9356ba65e2d94"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/kosaki.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 33666,
+      "sha256": "ff9448e1e99358780393d5cf0dd1aeb1be4b77e3cf2cab23a0bbf071a6985af2"
+    },
+    "promptSha256": "2ab0814ba6c47766b65e53a08480f0efbf1213e1cb58e013acfa72ac4134ed72",
+    "notes": "棕发侧缕与浅蓝水手领，橙色领巾和交握双手清晰。",
+    "approval": "pending"
+  },
+  {
+    "id": "marika",
+    "name": "橘万里花",
+    "work": "伪恋",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://www.nisekoi.jp/chara/#marika",
+    "imageUrl": "https://www.nisekoi.jp/assets/img/chara/05/img_main.png",
+    "original": {
+      "path": "review/originals/marika.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1842369,
+      "sha256": "a32204e9dfefb77c3e969f656b60a9a9fb4531d440c1ea538305825c65eb49d8"
+    },
+    "web": {
+      "path": "public/characters/main/marika.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 195992,
+      "sha256": "fcd238664e1239c98a83a8cac729ca87e45e319cd9c6bac82f6fb3852abc17ee"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/marika.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 38774,
+      "sha256": "b5f5dbab136bb7daeca8ddc0ab6035b8f897a6a4cf3c8d525c5174ee4ccf662c"
+    },
+    "promptSha256": "32e36797cb19239853c0e1e3049c4f8584c111a2250d536896db22dd972436bc",
+    "notes": "橘发与花饰、黑色水手领和黄色领巾，发丝完整。",
+    "approval": "pending"
+  },
+  {
+    "id": "raku",
+    "name": "一条乐",
+    "work": "伪恋",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://www.nisekoi.jp/chara/#raku",
+    "imageUrl": "https://www.nisekoi.jp/assets/img/chara/01/img_main.png",
+    "original": {
+      "path": "review/originals/raku.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1631054,
+      "sha256": "778dcd99801e6c548229b251a857a994afee2975e613cd801843ef722306a6ff"
+    },
+    "web": {
+      "path": "public/characters/main/raku.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 117994,
+      "sha256": "7a081c94e9055af1e8be82ae9016a0d601577381f3af8411eecfbb4141ac3b6d"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/raku.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 25206,
+      "sha256": "1d5abcc3c1ce72a1d5037f9d5fc7b99ddffa8509213adada1cee192754d5228f"
+    },
+    "promptSha256": "16fa0504fc7aa99b482b6bf2c8d294f9905de748e2722372d4900549ddecef63",
+    "notes": "深蓝短发、校服与胸前吊坠，面部和领口细节清楚。",
+    "approval": "pending"
+  },
+  {
+    "id": "bocchi",
+    "name": "后藤一里",
+    "work": "孤独摇滚！",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://bocchi.rocks/omnibus/character/",
+    "imageUrl": "https://bocchi.rocks/omnibus/assets/img/page/character/hitori/image_movienew.png",
+    "original": {
+      "path": "review/originals/bocchi.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1884211,
+      "sha256": "93a3bf68456b75a9c374ddd610862b96025ea9b0a2790d0c88f41d023434fb1a"
+    },
+    "web": {
+      "path": "public/characters/main/bocchi.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 201964,
+      "sha256": "7e310b9cf8e5b9f56ed30b669991dfe3075001623ab5f86622ec4849ac69cbee"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/bocchi.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 37490,
+      "sha256": "30a01653cf1d3ce0e1ba385ef44af86287f7bd4911bf80692d4e6d45b53ae671"
+    },
+    "promptSha256": "4935c621e0e70ab00510c193c89af8de8dfa6732d4805aff00edb1fb3490b1e6",
+    "notes": "粉色长发与方块发饰，改用标志性粉色运动外套，略显紧张。",
+    "approval": "pending"
+  },
+  {
+    "id": "kita",
+    "name": "喜多郁代",
+    "work": "孤独摇滚！",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://bocchi.rocks/omnibus/character/ikuyo.html",
+    "imageUrl": "https://bocchi.rocks/omnibus/assets/img/page/character/ikuyo/image_movienew.png",
+    "original": {
+      "path": "review/originals/kita.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1731026,
+      "sha256": "5e6e9f8a9696a0318b80cf9f9123aa7b5c01632f302931b31ae6f3084a5f1a75"
+    },
+    "web": {
+      "path": "public/characters/main/kita.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 154374,
+      "sha256": "ce69322c8a1f1e5627cc257575b0ac4a71b64110d2122b18486973a63bc3bdde"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/kita.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 30562,
+      "sha256": "a3bb2e2ae5211ccd3ecc779ccf884ee3574279af9604a474d4c3bae9edfdc68c"
+    },
+    "promptSha256": "2247446edf9c23c8cd77cbdb4d5ae8ce6f1c6e848f3b66fd8cb26c785a5d20b5",
+    "notes": "红发侧束与绿色眼睛，沿用演出黑色上衣，笑容鲜明。",
+    "approval": "pending"
+  },
+  {
+    "id": "nijika",
+    "name": "伊地知虹夏",
+    "work": "孤独摇滚！",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://bocchi.rocks/omnibus/character/nijika.html",
+    "imageUrl": "https://bocchi.rocks/omnibus/assets/img/page/character/nijika/image_movienew.png",
+    "original": {
+      "path": "review/originals/nijika.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1909413,
+      "sha256": "288ec77c3368e8a9a2c9a74afa558dba2ced75b4d722dd5923d965c529df19d2"
+    },
+    "web": {
+      "path": "public/characters/main/nijika.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 240432,
+      "sha256": "2b9afc46f9889fc887e3cbc3d45ee80c49879c41cf1c2c4d742b769450e27a79"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/nijika.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 45848,
+      "sha256": "d2c2806ae0eb749a9b5d4d09e341710342b503cf026ac20659114cb831ea060d"
+    },
+    "promptSha256": "42dc2ca6f67efbe4b46575503cdf8bfb5fefceaff36c9883c662f1b963b943bf",
+    "notes": "黄色侧马尾与头顶三角发束，红领结和挥手动作清楚。",
+    "approval": "pending"
+  },
+  {
+    "id": "ryo",
+    "name": "山田凉",
+    "work": "孤独摇滚！",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://bocchi.rocks/omnibus/character/ryo.html",
+    "imageUrl": "https://bocchi.rocks/omnibus/assets/img/page/character/ryo/image_movienew.png",
+    "original": {
+      "path": "review/originals/ryo.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1790435,
+      "sha256": "8d68934241af176f9478232f0cfc25f139313491a87e05e179eef8503076f8fb"
+    },
+    "web": {
+      "path": "public/characters/main/ryo.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 139996,
+      "sha256": "1fbb9c345d0a06410de1bf1cafd1cf2e5067b4a8b9cd762898ff15f2ac861b37"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/ryo.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 27634,
+      "sha256": "ab6fa504c51ce964bcdae341b1f28c3c3dd69a935d8064384be5d60ef7e50a5d"
+    },
+    "promptSha256": "f3dae82998be0811bdd21e1172d7cb7a982836f72fe104d8dc1b1b07000c5f71",
+    "notes": "深蓝短发与黄色眼睛，黑色叠穿上衣，平静侧视。",
+    "approval": "pending"
+  },
+  {
+    "id": "kaguya",
+    "name": "四宫辉夜",
+    "work": "辉夜大小姐想让我告白",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://kaguya.love/character/",
+    "imageUrl": "https://kaguya.love/assets/3rd/t/img/chara/img_chara01.png",
+    "original": {
+      "path": "review/originals/kaguya.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1407455,
+      "sha256": "6030c3b5d3cca2a697f3c3f7a85da30c2edecd13d6d48e6a6c32b9f238b3cac2"
+    },
+    "web": {
+      "path": "public/characters/main/kaguya.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 80284,
+      "sha256": "513b4e971f7ab1f3fd87d4ad402a38935f1873e4858fc5a32901f02994e85a58"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/kaguya.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 17972,
+      "sha256": "a036c65afe39b2cbe1397e046a5d9ffb5cf4a05937a0e87f70cfb1632b4683b3"
+    },
+    "promptSha256": "a349efae66517e8007b4e42448502a776a491ed1c2f728c8c6a2fe8111fa1436",
+    "notes": "黑发红缎带、红眼与黑色制服，人物独立无附字。",
+    "approval": "pending"
+  },
+  {
+    "id": "miyuki",
+    "name": "白银御行",
+    "work": "辉夜大小姐想让我告白",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://kaguya.love/character/",
+    "imageUrl": "https://kaguya.love/assets/3rd/t/img/chara/img_chara02.png",
+    "original": {
+      "path": "review/originals/miyuki.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1495051,
+      "sha256": "71109419827c78ce580962317e103402f1f63015b416985bf557a4ad469b6989"
+    },
+    "web": {
+      "path": "public/characters/main/miyuki.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 94128,
+      "sha256": "ed7e8d516f784d0d0e1047bb1a9d763a92edf4310dab457258c5d32354320635"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/miyuki.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 19784,
+      "sha256": "6f8e627620cc55026f616684a9ad387043084d74863b53c7a7b72ea9f418ab70"
+    },
+    "promptSha256": "9e422e3be69fbc63427732b18119ff3b45320fe1208b69e986fb70de025d19b3",
+    "notes": "浅金色短发、蓝眼和深色立领制服，整理袖口。",
+    "approval": "pending"
+  },
+  {
+    "id": "chika",
+    "name": "藤原千花",
+    "work": "辉夜大小姐想让我告白",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://kaguya.love/character/",
+    "imageUrl": "https://kaguya.love/assets/3rd/t/img/chara/img_chara03.png",
+    "original": {
+      "path": "review/originals/chika.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1612727,
+      "sha256": "78b267bc8f62473d75031b037b5c7b729b951b433cc545264e98c931c0a86ef9"
+    },
+    "web": {
+      "path": "public/characters/main/chika.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 130132,
+      "sha256": "657096aa040cf1168f454cc4b22bcad75b948e1b757de1d55b19d6f19d9a03e3"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/chika.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 26006,
+      "sha256": "a146c720266eef4d5550d6c6eb854a66d2ec94b450306d6151b23a0f3809a795"
+    },
+    "promptSha256": "3cde812de356487ade7b202950d163d84aec130af18cb0e8e419e1b43cf260f4",
+    "notes": "粉发、黑色发结和蓝眼，指尖手势及笑容可见。",
+    "approval": "pending"
+  },
+  {
+    "id": "ishigami",
+    "name": "石上优",
+    "work": "辉夜大小姐想让我告白",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://kaguya.love/character/",
+    "imageUrl": "https://kaguya.love/assets/3rd/t/img/chara/img_chara04.png",
+    "original": {
+      "path": "review/originals/ishigami.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1475556,
+      "sha256": "bb8ad2d6478126420cde3cebf6738fc8926f8670ec2a4c7e5b3a175a07eeba9c"
+    },
+    "web": {
+      "path": "public/characters/main/ishigami.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 92684,
+      "sha256": "51ed9c705c97042678d68cfca07e0895b66ffe5d5ed5bd71b7a384919e9cbc9c"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/ishigami.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 20312,
+      "sha256": "7ffd16a1fe4850a23037ad93a756bf5a7d94e79a30a17c7c80866037c293c298"
+    },
+    "promptSha256": "931d46b7ca10a3fc463da90b99328470d06eb8013e497702f7fc9415da252f05",
+    "notes": "深色侧分长刘海遮眼，头戴式耳机绕颈，表情含蓄。",
+    "approval": "pending"
+  },
+  {
+    "id": "frieren",
+    "name": "芙莉莲",
+    "work": "葬送的芙莉莲",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://frieren-anime.jp/character/chara_group1/1-1/",
+    "imageUrl": "https://frieren-anime.jp/wp-content/uploads/2023/08/chara01_full1.png",
+    "original": {
+      "path": "review/originals/frieren.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 2090339,
+      "sha256": "c761f1fd26acd60656d2bac46a811751dbd2e908fbbd9782d712e73f0c7aca9e"
+    },
+    "web": {
+      "path": "public/characters/main/frieren.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 197284,
+      "sha256": "f0137759885708979af7a1e13852ee756cff6c576a6b53009896e4fbe05f0f10"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/frieren.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 34894,
+      "sha256": "99de3b0888ed91c8ea57cd9978003fce89cbfe064a1ef837e4a453c64ed5002b"
+    },
+    "promptSha256": "8b51d34000a356574ef0430221fcaa4935b9e5b04bf28ce5f7e2b4da69bf41d5",
+    "notes": "银白双马尾、精灵耳与红耳坠、白金法袍和书册均清楚。",
+    "approval": "pending"
+  },
+  {
+    "id": "fern",
+    "name": "菲伦",
+    "work": "葬送的芙莉莲",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://frieren-anime.jp/character/chara_group1/1-5/",
+    "imageUrl": "https://frieren-anime.jp/wp-content/uploads/2023/08/chara02_full1.png",
+    "original": {
+      "path": "review/originals/fern.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1816747,
+      "sha256": "64e13bea0ceb2ae972bb9df9ce2591e9399d80c6989509f737bc53b8fc429244"
+    },
+    "web": {
+      "path": "public/characters/main/fern.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 140472,
+      "sha256": "041e1f7bcde7eedfc477ddb5f569bcaaa47410df02793ea35361c440d899fe60"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/fern.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 25890,
+      "sha256": "410464f84317ab285bee487c6cf4531f3988da3b914a82acafa7af9c82a1821c"
+    },
+    "promptSha256": "d55e5ced1e8f3bbd96d126735879c3578295d6c9762ebacc62b7066e749d18fa",
+    "notes": "深紫长发、齐刘海和宽袖黑外衣，手扶领口。",
+    "approval": "pending"
+  },
+  {
+    "id": "stark",
+    "name": "休塔尔克",
+    "work": "葬送的芙莉莲",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://frieren-anime.jp/character/chara_group1/1-6/",
+    "imageUrl": "https://frieren-anime.jp/wp-content/uploads/2023/08/chara03_full1.png",
+    "original": {
+      "path": "review/originals/stark.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1839045,
+      "sha256": "17a538e849d1733a48437efa1180c74d6ff77cbe55268e9b1de310dd710ee275"
+    },
+    "web": {
+      "path": "public/characters/main/stark.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 132534,
+      "sha256": "3f3becd499beceb0cfd98d2461d49c0616d42b5f46ab1bfe5846e2b7bb7d3433"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/stark.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 25408,
+      "sha256": "90123fda0f9a9aeb3e3d6b180e4e8abe4eb32579aed8b5bcd127d8ed87523803"
+    },
+    "promptSha256": "94d4b310dbf373dc0954c839ed6a13035922a35512a2273495b3cefea69f642c",
+    "notes": "铜红乱发、红色外衣与斜肩带，前额发束靠近上缘。",
+    "approval": "pending"
+  },
+  {
+    "id": "himmel",
+    "name": "辛美尔",
+    "work": "葬送的芙莉莲",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://frieren-anime.jp/character/chara_group1/1-2/",
+    "imageUrl": "https://frieren-anime.jp/wp-content/uploads/2023/08/chara4_full1.png",
+    "original": {
+      "path": "review/originals/himmel.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1953678,
+      "sha256": "51a9a19fd84f0aabe6aba64298efc293d360d1ff6eb95529957ea517e196c36d"
+    },
+    "web": {
+      "path": "public/characters/main/himmel.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 141252,
+      "sha256": "43eddb9f34f02d565c8ebfe72bb5aea01009d32f8fab11fe86c806197daed059"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/himmel.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 27226,
+      "sha256": "85da27c34406efb1e9e0ec79c65d69bb2813bc6d12552157ee4b806cd304bbc0"
+    },
+    "promptSha256": "660b8b632ac72cf8eac9576273dd4acfdbc05fdab932c8639194dff7f5ae1f5e",
+    "notes": "浅蓝发、白披风与蓝色束领服，人物完整，披风下缘延至左右边界。",
+    "approval": "pending"
+  },
+  {
+    "id": "hachiman",
+    "name": "比企谷八幡",
+    "work": "我的青春恋爱物语果然有问题",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://oregairu.mages.co.jp/2nd/character/",
+    "imageUrl": "https://oregairu.mages.co.jp/2nd/character/img/image_hikigayahachiman.png",
+    "original": {
+      "path": "review/originals/hachiman.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1567909,
+      "sha256": "e09f3dfa7583492937a4c91a29cee5f388f22c90aefc815277dcd12f18bd8c1f"
+    },
+    "web": {
+      "path": "public/characters/main/hachiman.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 103772,
+      "sha256": "2cde6d1e1e069b91fa24aea5d0f372e518b902ee439b5c2ed3598a7ca465795f"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/hachiman.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 22724,
+      "sha256": "5cdd05306d5940e8c6845490830e0eaf150930cfdc1232a7c897119bf8e226c2"
+    },
+    "promptSha256": "2c9ab2914afd3138f03a7252f997a3dfa6bd684d39a60ce86705d062e7010e72",
+    "notes": "深色短发、顶部翘发与略倦的眼神，校服领口松开。",
+    "approval": "pending"
+  },
+  {
+    "id": "yukino",
+    "name": "雪之下雪乃",
+    "work": "我的青春恋爱物语果然有问题",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://oregairu.mages.co.jp/2nd/character/yukinoshitayukino/",
+    "imageUrl": "https://oregairu.mages.co.jp/2nd/character/img/image_yukinoshitayukino.png",
+    "original": {
+      "path": "review/originals/yukino.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1951208,
+      "sha256": "86227fb26f6667f90c7a9f30580eaa26b2e60331e0e3189654691e0b89b20c1d"
+    },
+    "web": {
+      "path": "public/characters/main/yukino.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 206264,
+      "sha256": "b7488193e8def182cd893951bc23fc31a5af3f38980c50a0d88646d34ab13b0c"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/yukino.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 37764,
+      "sha256": "5da557c3479f45e6577446411cac5822ae2e60bc90094b66a741c39861a6d384"
+    },
+    "promptSha256": "7d94f5629ca114dc4fac435b30dd3d4885faeee591c7564e3d2a61360d8f0170",
+    "notes": "黑色长直发、蓝眼和红色蝴蝶结，抬手拨发。",
+    "approval": "pending"
+  },
+  {
+    "id": "yui",
+    "name": "由比滨结衣",
+    "work": "我的青春恋爱物语果然有问题",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://oregairu.mages.co.jp/2nd/character/yuigahamayui/",
+    "imageUrl": "https://oregairu.mages.co.jp/2nd/character/img/image_yuigahamayui.png",
+    "original": {
+      "path": "review/originals/yui.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1710383,
+      "sha256": "6baa056e68951e848e68069876e9919f163ceffdd279bc53876b82976871650b"
+    },
+    "web": {
+      "path": "public/characters/main/yui.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 148746,
+      "sha256": "2ba6767c75660a8bc09850639614344113bc492cae58e9963cdbd2ba9a6e663b"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/yui.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 29584,
+      "sha256": "c03df5dfee5b0853e935d0a18247790b00b151220553737a816c45d963d0e8eb"
+    },
+    "promptSha256": "fc2e65c64fb51d7d68e3cca613085e0b8941ff0bf2e20785c32e84a31155888a",
+    "notes": "珊瑚粉发髻、敞领制服与挥手微笑，头部发型完整。",
+    "approval": "pending"
+  },
+  {
+    "id": "iroha",
+    "name": "一色彩羽",
+    "work": "我的青春恋爱物语果然有问题",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://oregairu.mages.co.jp/2nd/character/isshikiiroha/",
+    "imageUrl": "https://oregairu.mages.co.jp/2nd/character/img/image_isshikiiroha.png",
+    "original": {
+      "path": "review/originals/iroha.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1694839,
+      "sha256": "e65d760e0ad9e6ce59ad0df6d77860e7444b2ec01d9973aeaa8cd1de2b3730c0"
+    },
+    "web": {
+      "path": "public/characters/main/iroha.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 135112,
+      "sha256": "a2a2164e47192d74abd1e4f86c9802bb49460b28f5700d649c67dfefb9e31724"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/iroha.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 25566,
+      "sha256": "23451bb8558bc9347a4c8ef90f408d3a23add6c9095afb66cea9281014b71ab6"
+    },
+    "promptSha256": "122b1aef701762f113a7cea24c0639606aa372a5fd764c9bcc2981bb4dc21688",
+    "notes": "蜂蜜棕短发、粉色针织开衫和校服，抬手托颌。",
+    "approval": "pending"
+  },
+  {
+    "id": "mitsuha",
+    "name": "宫水三叶",
+    "work": "你的名字。",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://www.kiminona.com/#chara",
+    "imageUrl": "https://www.kiminona.com/images/top/chara_mitsuha_vsl.png",
+    "original": {
+      "path": "review/originals/mitsuha.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1635159,
+      "sha256": "07c022ea96eeef8ab3cc9f32f8e30338f4561d6ff2fed649c2b12e376dadb7e9"
+    },
+    "web": {
+      "path": "public/characters/main/mitsuha.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 129708,
+      "sha256": "987c3734ce5e075fc40dac06ee4f941400fc7585451028c05b25bcc7d2f13dd8"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/mitsuha.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 26970,
+      "sha256": "cfddbb7ce38e86133bfdfce3482df917930bdc2165e4a10eb5b2d8dbf7568ce0"
+    },
+    "promptSha256": "eb166c6bab9702a1483fb763cde655f8953cd621d2273ea44ab4129aa4ad5f84",
+    "notes": "扎发、橘红组纽和蜜色背心，保留深蓝肩包。",
+    "approval": "pending"
+  },
+  {
+    "id": "taki",
+    "name": "立花泷",
+    "work": "你的名字。",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://www.kiminona.com/#chara",
+    "imageUrl": "https://www.kiminona.com/images/top/chara_taki_vsl.png",
+    "original": {
+      "path": "review/originals/taki.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1529404,
+      "sha256": "6e68cbef23a46725b7b1fbebc6d670ab7270fcbf54ec5368b9890d4f3f00f5f1"
+    },
+    "web": {
+      "path": "public/characters/main/taki.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 96114,
+      "sha256": "7831a98ccf53895a479214575ae1757c00fc099177b7f180c9591385e02acd20"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/taki.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 20520,
+      "sha256": "f705a70a22e1ddf81da1ba0b67b23c14d51e1b6a62dab3906eca074a8f0175d3"
+    },
+    "promptSha256": "13413d6052fae56338e481ff91217ac81da9abb584d6e29503d998f85ab0e9cc",
+    "notes": "粟棕短发、白衬衫、条纹领带和腕上结绳，扶后颈姿势清晰。",
+    "approval": "pending"
+  },
+  {
+    "id": "miki",
+    "name": "奥寺美纪",
+    "work": "你的名字。",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://www.kiminona.com/#chara",
+    "imageUrl": "https://www.kiminona.com/images/top/chara_miki_face01.png",
+    "additionalReferenceUrls": [
+      "https://www.kiminona.com/images/top/chara_miki_ss01.png",
+      "https://www.kiminona.com/images/top/chara_miki_ss02.png"
+    ],
+    "original": {
+      "path": "review/originals/miki.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1575154,
+      "sha256": "e4d7f395e6be672e2f4b5576d91aff7238afd26af25f959dc16a52edb1cb3ef6"
+    },
+    "web": {
+      "path": "public/characters/main/miki.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 110384,
+      "sha256": "9a01b50cf2c6765ff5fa910466de6a4e311c4c2f01d766093e05e874ea6083ab"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/miki.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 24004,
+      "sha256": "9e78622291c250a8f45f2448ad8aa605f6a489a87537b5f353ebdec972d5d8ed"
+    },
+    "promptSha256": "403073e34757168adf9114f0213837b21cff2aa9de9bacf6dafd13bc4d6feeb0",
+    "notes": "成年女性外出装，浅色宽檐帽和栗棕卷发清楚，帽檐完整。",
+    "approval": "pending"
+  },
+  {
+    "id": "teshi",
+    "name": "敕使河原克彦",
+    "work": "你的名字。",
+    "generator": "image_gen",
+    "model": null,
+    "sourcePage": "https://www.kiminona.com/#chara",
+    "imageUrl": "https://www.kiminona.com/images/top/chara_teshigawara_ph.png",
+    "original": {
+      "path": "review/originals/teshi.png",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 1522714,
+      "sha256": "010907e11735bed6144f526eec17feac0836809fe76a9f0c0e63aaa59790b196"
+    },
+    "web": {
+      "path": "public/characters/main/teshi.webp",
+      "width": 768,
+      "height": 1152,
+      "bytes": 94384,
+      "sha256": "1ed565f2e6f5c8e491c72f8c03a5fdc4ab811053d38ca416696d99c66aeb5e81"
+    },
+    "thumb": {
+      "path": "public/characters/thumbs/teshi.webp",
+      "width": 280,
+      "height": 420,
+      "bytes": 21922,
+      "sha256": "77e4911e037fbdd4f96ac19a599941085ffb00347ac7f3e8f68e48a9242a58fe"
+    },
+    "promptSha256": "b0bf4f883a9f2d0c416984816fd16e2c0a3e5e9c8058185aedba48569d5ed3a1",
+    "notes": "短寸头、棕色肤色与黑白拼袖上衣，依据角色页剧照绘制独立人物。",
+    "approval": "pending"
+  }
+]

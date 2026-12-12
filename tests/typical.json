@@ -1,0 +1,130 @@
+{
+  "yanami": {
+    "choices": "BACDAAACBCCAABBABDDACABBCBCACCCA",
+    "why": "假期先约朋友，群里冷场会有点失落。和喜欢的人聊完会回味细节，更舍不得改变熟悉的相处方式。"
+  },
+  "lemon": {
+    "choices": "DAABAABCABAAAAADABCDAABADCBDABBD",
+    "why": "跑完规定距离还想试试自己的极限，邀请别人也很直接。闹别扭后会先走一走，有机会就继续挑战。"
+  },
+  "komari": {
+    "choices": "ACBCBBCBBDCDCCBDDCACDDDCCCADDBBB",
+    "why": "容易从共同作品开始交朋友，反复琢磨说过的话，也能在想清楚后主动开口。愿意独自续写故事并守住共同任务。"
+  },
+  "nukumizu": {
+    "choices": "ABDCBCDBABACCCDBDBDDDBDDDCADDAAB",
+    "why": "习惯在教室边上独处，朋友不开心时安静留在旁边。尊重彼此爱好，愿意帮忙但不接管别人的安排。"
+  },
+  "emilia": {
+    "choices": "CDDACDAAAADCCCABBABBCBDCCCAABBBC",
+    "why": "愿意主动询问别人的感受，给朋友自己决定的空间。有分歧会说明立场，遇到难处仍愿意一起想办法。"
+  },
+  "rem": {
+    "choices": "BCAACBCBDADDCCBABAAACCACACAADBBC",
+    "why": "记得朋友一路付出的努力，约定取消时先确认对方是否需要帮忙。面对比赛愿意陪练，真正认定以后会把喜欢说出来。"
+  },
+  "ram": {
+    "choices": "DBDCCCCDAAABCDDBABBDBBDADAACAAAD",
+    "why": "不想额外消耗精力，冲突时直接讲理由。愿意理清现实条件，时间紧时先抓重点，给合作划出明确期限。"
+  },
+  "subaru": {
+    "choices": "CACBAABACABAAACAACABAACBBBCBCBBA",
+    "why": "会用玩笑拉起气氛，也会主动表达喜欢。想再努力一次，遇到难关时愿意拉上伙伴一起想办法。"
+  },
+  "chitoge": {
+    "choices": "CACBABACBACAABACCDCBACBACADBABAD",
+    "why": "被点到会先试着回答，和朋友也敢当面争论。真遇上心动的人，反而担心开口不妥，更想借共同活动靠近。"
+  },
+  "kosaki": {
+    "choices": "BBDDBDABBCCCCBBADDBACCDCCBCADCCC",
+    "why": "先靠近熟人，安静陪着情绪低落的朋友。心动后反复想起聊天细节，想靠近又希望等到更自然的时机。"
+  },
+  "marika": {
+    "choices": "CCCDAABADABACACAAAABCCACCACAABBC",
+    "why": "会提前规划相处的机会，原定见面取消就再约。明白自己的期待，愿意直接邀请、表达并坚持原来的目标。"
+  },
+  "raku": {
+    "choices": "BDDACCAAACDDCCBABDBABCACAAABDCBA",
+    "why": "重视相处时的安稳和集体的感受。朋友有事先问能帮什么，临近截止时会补上分工，自己的心意却想再等等。"
+  },
+  "bocchi": {
+    "choices": "ACBCDBDBBDCCDDBCDCDCCDDCBCBDDBBB",
+    "why": "倾向坐在边上，会揣摩同学反应，邀约常在心里排练。独自琢磨爱好很能坚持，遇到久别的朋友仍愿意出门。"
+  },
+  "kita": {
+    "choices": "CACAAAAACCBAAACABAABAACDBBCACBDA",
+    "why": "遇见欣赏的人会去认识，想了解对方在做什么。喜欢分享作品、和同好一起学，遇到瓶颈会主动请教。"
+  },
+  "nijika": {
+    "choices": "CCAACAAAAABDAACBCABBBACBABABADBA",
+    "why": "习惯主动邀约，安排活动会顾到多数人的感受。愿意和伙伴一起练习，截止前会及时协调分工，长期目标不轻易放下。"
+  },
+  "ryo": {
+    "choices": "ABBCACDDAAACBDDBBBDCDBDBCDBDABCD",
+    "why": "独自做喜欢的事就很自在，能接受兴趣各异。看完作品想深挖细节，宁愿按自己的节奏摸索，也要保留创作兴趣。"
+  },
+  "kaguya": {
+    "choices": "ACACBBCBBDCBCCBCCABABBACAAACBAAC",
+    "why": "习惯先观察再安排。重要的聊天会仔细复盘，邀请时会选双方都感兴趣的活动，等彼此信任后再考虑下一步。"
+  },
+  "miyuki": {
+    "choices": "CCABCBCAADDBDACBCCBBBBADAAABDAAD",
+    "why": "晚自习还会继续练习，遇到成绩落差先改方法。集体任务愿意扛起协调责任，个人心意却要等到准备得更充分。"
+  },
+  "chika": {
+    "choices": "CACAAABCCCBAAAABCCACAABBBDDBCDAD",
+    "why": "总想把大家拉来玩点新鲜的，冷场时会发表情包或讲笑话。想学的先试一遍，卡住就换个玩法。"
+  },
+  "ishigami": {
+    "choices": "ABBCDBDBBDDDCCBCDABCDBDABDBABBBC",
+    "why": "在人群外围先观察，碰上尴尬容易反复回想。愿意替朋友分担难处，通过自己坚持练习靠近在意的人。"
+  },
+  "frieren": {
+    "choices": "ABDCCCDDABACBCDBBADADBDCCCCDBBCB",
+    "why": "希望留出自由摸索的时间，习惯独自钻研和慢慢理解对方。重看照片才发现平常小事珍贵，毕业会独自走一遍旧路。"
+  },
+  "fern": {
+    "choices": "BCDCBBCBBBCDCCBADBBABCACACACDCBC",
+    "why": "重视明确计划和日常次序，留心同伴的需要。约定落空会自己消化失落，遇到任务延误则会问清具体时间。"
+  },
+  "stark": {
+    "choices": "BBCADDACACDDABAACDBDCACBABCABCBC",
+    "why": "和熟人待在一起很放松，上台前会怕尴尬。能陪朋友一起准备，临到任务出问题也愿意站出来帮忙。"
+  },
+  "himmel": {
+    "choices": "CADACAAAADDABABBBADACCBDCBDAABBA",
+    "why": "会为朋友改变行程，珍惜能一起做的小事。喜欢用具体安排传达心意，毕业时更想留一张大家都在的照片。"
+  },
+  "hachiman": {
+    "choices": "ABBCBBDDADABBCBCDBCADBDADAADBABC",
+    "why": "习惯坐在边缘观察，冷场时能独处，争执后会追问自己在意什么。重视真实感受，解决问题先分析实际代价。"
+  },
+  "yukino": {
+    "choices": "ACACCCCDAAABCCDBBBBBBBAAAAACBAAB",
+    "why": "习惯独立安排学习，回答问题会坦率区分懂与不懂。面对分歧把事实说清，帮助朋友也从分析准备条件入手。"
+  },
+  "yui": {
+    "choices": "BACDDAACBCBCAABACDDACACBCBCACCCA",
+    "why": "常主动约上大家，群聊冷场会在意。争执后先找机会缓和，喜欢的人面前也更想以共同活动延续相处。"
+  },
+  "iroha": {
+    "choices": "CADDAACCDCBBAACBBCBDBACDABCBCCDD",
+    "why": "能顺势搭话，也懂得把话题转给更聊得来的人。需要时会借助同伴和前辈的经验，把眼前任务重新分配好。"
+  },
+  "mitsuha": {
+    "choices": "BCBDBDAABCDABABABAABCDBDCDCABBBD",
+    "why": "想去看看日常之外的生活，会设法安排一次见面。喜欢把现在记录下来，也愿意守住重要的人和回忆。"
+  },
+  "taki": {
+    "choices": "DCBBACBADAABACBBAABABABADAABADAD",
+    "why": "有了线索就想亲自确认，喜欢边做边试，也会回想聊过的细节。遇到阻碍时先检查方法，再尝试新的做法。"
+  },
+  "miki": {
+    "choices": "CDDDCAAAAAACCCDBABBDBCDADABABACC",
+    "why": "能主动开启交谈，也愿意听清对方的理由。遇到失约可以另做安排，兴趣不同或迟迟未回复时都给彼此空间。"
+  },
+  "teshi": {
+    "choices": "BBCCACCCDADDACDBCBDDABBBBAABADAA",
+    "why": "在熟人中最自在，碰到难题会和朋友一起动手试。活动前先看时间经费，进度告急就把人手重新安排好。"
+  }
+}
